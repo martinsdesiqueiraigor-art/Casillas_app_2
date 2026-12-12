@@ -1,7 +1,7 @@
 // service-worker.js — Cache offline-first do Casillas App
 // Estratégia: cache-first para assets estáticos, network-first para navegação.
 
-const CACHE_VERSION = 'casillas-v22-escala-ui-01';
+const CACHE_VERSION = 'casillas-v22-calc-pwa-01';
 const CACHE_ASSETS = [
   './js/core/eventBus.js',
   './js/core/outboxStore.js',
@@ -27,6 +27,8 @@ const CACHE_ASSETS = [
   './js/modules/guia/ui/dom.js',
   './js/modules/guia/ui/figuras.js',
   './js/modules/ui/calcKit.js',
+  './js/plataforma.js',
+  './js/plataforma-regras.js',
   './',
   './index.html',
   './offline.html',

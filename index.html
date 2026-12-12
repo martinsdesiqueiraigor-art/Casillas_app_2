@@ -26,10 +26,7 @@
 </head>
 <body>
 
-  <!-- Banner de instalação PWA -->
-  <button id="btn-install" class="btn btn-outline hidden" type="button">
-    📲 Instalar App
-  </button>
+  <!-- Convite para instalar: criado por js/plataforma.js (CALC-PWA-01) -->
 
   <!-- Banner de trial -->
   <div id="trial-banner" class="trial-banner hidden" role="status">
@@ -59,6 +56,7 @@
   </header>
 
   <div id="options-menu" class="options-menu hidden" role="menu">
+    <button class="options-item" id="opt-plataforma" type="button" role="menuitem"><span class="options-icon" aria-hidden="true">←</span><span>Plataforma Casillas</span></button>
     <button class="options-item" id="opt-settings" type="button" role="menuitem"><span class="options-icon" aria-hidden="true">⚙</span><span>Configurações</span></button>
     <button class="options-item" id="opt-keyboard" type="button" role="menuitem">
       <span class="options-icon" aria-hidden="true">⌨️</span>
@@ -112,6 +110,10 @@
         <div class="menu-category">
           <span class="menu-category-title" data-icon="cat-calculos">INÍCIO</span>
           <ul>
+            <li class="menu-item" id="menu-plataforma" data-action="plataforma">
+              <span class="menu-icon menu-icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span>
+              <span class="menu-label">Plataforma Casillas</span>
+            </li>
             <li data-module="consultor-tecnico"><span>Consultor Técnico</span></li>
             <li data-module="home" class="menu-item">
               <span class="menu-icon" aria-hidden="true">⌂</span>
@@ -237,5 +239,6 @@
   </div>
 
   <script type="module" src="./js/app.js"></script>
+  <script type="module" src="./js/plataforma.js"></script>
 </body>
 </html>
