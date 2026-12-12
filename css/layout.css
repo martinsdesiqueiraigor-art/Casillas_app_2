@@ -300,6 +300,35 @@ body:not([data-module="home"]):not([data-module="guia"]):not([data-module="consu
   text-overflow: ellipsis;
 }
 
+/* ---------- Botão "Plataforma" no cabeçalho (CALC-PWA-01) ---------- */
+.btn-plataforma {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 12px 0 10px;
+  border: 1px solid #ff9a4d88;
+  border-radius: 999px;
+  background: rgba(240, 136, 62, 0.14);
+  color: #ffb27a;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-plataforma svg {
+  width: 16px;
+  height: 16px;
+}
+
+.btn-plataforma:active {
+  background: rgba(240, 136, 62, 0.28);
+}
+
 /* ---------- Convite para instalar (CALC-PWA-01) ---------- */
 .install-banner {
   position: fixed;

@@ -130,8 +130,7 @@ async function avaliar() {
 }
 
 function ligarBotoes() {
-  document.getElementById('menu-plataforma')?.addEventListener('click', abrirPlataforma);
-  document.getElementById('opt-plataforma')?.addEventListener('click', abrirPlataforma);
+  document.getElementById('btn-plataforma')?.addEventListener('click', abrirPlataforma);
 }
 
 function iniciar() {
