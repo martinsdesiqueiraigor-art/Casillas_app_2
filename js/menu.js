@@ -160,7 +160,7 @@ export function initShareButton() {
   btn.dataset.wired = '1';
 
   // URL da landing page (não do app)
-  const LANDING_URL = 'https://martinsdesiqueiraigor-art.github.io/Casillas-landing/';
+  const LANDING_URL = 'https://casillas.com.br/';
 
   btn.addEventListener('click', async () => {
     // Fecha o menu lateral

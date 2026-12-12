@@ -300,18 +300,70 @@ body:not([data-module="home"]):not([data-module="guia"]):not([data-module="consu
   text-overflow: ellipsis;
 }
 
-/* ---------- Botão instalar ---------- */
-#btn-install {
+/* ---------- Botão "Plataforma" no cabeçalho (CALC-PWA-01) ---------- */
+.btn-plataforma {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 12px 0 10px;
+  border: 1px solid #ff9a4d88;
+  border-radius: 999px;
+  background: rgba(240, 136, 62, 0.14);
+  color: #ffb27a;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-plataforma svg {
+  width: 16px;
+  height: 16px;
+}
+
+.btn-plataforma:active {
+  background: rgba(240, 136, 62, 0.28);
+}
+
+/* ---------- Convite para instalar (CALC-PWA-01) ---------- */
+.install-banner {
   position: fixed;
   left: var(--sp-3);
+  right: var(--sp-3);
   bottom: calc(var(--safe-bottom) + var(--bottom-nav-height, 72px) + var(--sp-3));
   z-index: 150;
-  width: auto;
-  max-width: calc(100vw - 2 * var(--sp-3));
-  min-height: 44px;
-  padding: 0 var(--sp-4);
+  max-width: 560px;
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
   background: var(--bg-card);
+  border: 1px solid var(--border-color, rgba(255, 255, 255, 0.12));
+  border-radius: 12px;
   box-shadow: var(--shadow-strong);
+}
+
+.install-banner-text {
+  flex: 1 1 220px;
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+.install-banner-actions {
+  display: flex;
+  gap: var(--sp-2);
+  margin-left: auto;
+}
+
+.install-banner-actions .btn {
+  min-height: 44px;
 }
 
 @media (max-width: 420px) {
